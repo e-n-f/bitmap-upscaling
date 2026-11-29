@@ -315,6 +315,20 @@ correction. In the earlier ASCII grids for Los Angeles 12 and San Francisco 18, 
 the labels of the last few characters on the last line by one. Boxes are now labelled by the glyph's own code, and
 all picks were re-run.
 
+### Boston
+
+`phase-grid/square-ls2-mac/Boston_<size>_sq_ls2_mac` are full-character-set grids, like the others in that folder,
+for Boston 13, 15, 20, 24, 26 and 30. No original resource-fork Boston is in the sources here. These come from the OS X
+`.dfont` conversions in JohnDDuncanIII/macfonts (copies in `dfont/`). Each is a bitmap-only sfnt holding one 1-bit
+strike (`bloc`/`bdat`), which `tools/sbitfont.py` reads exactly, metrics included.
+
+- **Character codes:** glyphs are keyed by the font's original Macintosh byte codes (its Mac Roman `cmap`), as in the
+  other Mac grids. Each box's `char` is the Mac Roman reading of its code.
+- **Mismatched symbols:** in a few slots Boston has its own symbols instead (Greek letters, fractions, and music
+  signs). There the `char` label names the Mac Roman character, not the glyph shown.
+
+`phase_grid.py --font` accepts these `.dfont` files.
+
 ### Apple II MousePaint fonts
 
 `phase-grid/square-ls2-apple2/` has grids for six bitmap fonts from MousePaint (Apple II). Despite some of their names,

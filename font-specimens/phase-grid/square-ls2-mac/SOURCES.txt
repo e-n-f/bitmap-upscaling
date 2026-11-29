@@ -19,3 +19,9 @@ SanFrancisco_18|._LOSTFONTS|FONT:1042
 Geneva_24|._System 6.0.8 Fonts_ff|FONT:408
 NewYork_24|._LOSTFONTS|FONT:280
 Toronto_24|._LOSTFONTS|FONT:1176
+Boston_13|dfont/Boston_13.dfont (JohnDDuncanIII/macfonts, Macintosh OS 1-6/OS X; bitmap-only sfnt strike)|sfnt ppem 13
+Boston_15|dfont/Boston_15.dfont (JohnDDuncanIII/macfonts, Macintosh OS 1-6/OS X; bitmap-only sfnt strike)|sfnt ppem 15
+Boston_20|dfont/Boston_20.dfont (JohnDDuncanIII/macfonts, Macintosh OS 1-6/OS X; bitmap-only sfnt strike)|sfnt ppem 20
+Boston_24|dfont/Boston_24.dfont (JohnDDuncanIII/macfonts, Macintosh OS 1-6/OS X; bitmap-only sfnt strike)|sfnt ppem 24
+Boston_26|dfont/Boston_26.dfont (JohnDDuncanIII/macfonts, Macintosh OS 1-6/OS X; bitmap-only sfnt strike)|sfnt ppem 26
+Boston_30|dfont/Boston_30.dfont (JohnDDuncanIII/macfonts, Macintosh OS 1-6/OS X; bitmap-only sfnt strike)|sfnt ppem 30

@@ -73,11 +73,14 @@ def fond_assoc(data):
 
 
 def collect(path):
-    fork = appledouble_rsrc(open(path, "rb").read())
+    data = open(path, "rb").read()
+    fork = appledouble_rsrc(data)
+    src = os.path.basename(path)[2:]
+    if not fork and path.lower().endswith(".dfont"):       # a data-fork suitcase: the whole file is a resource fork
+        fork, src = data, os.path.basename(path)
     if not fork:
         return []
     rs = resources(fork)
-    src = os.path.basename(path)[2:]
     fonds = {i: (n, d) for t, i, n, d in rs if t == "FOND"}
     fam_names = dict(APPLE_FAMILIES)
     fam_names.update({i >> 7: n for t, i, n, d in rs if t == "FONT" and (i & 127) == 0 and n})

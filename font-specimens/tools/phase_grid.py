@@ -1,6 +1,6 @@
 """Alignment-test specimen: the same few lines of a font repeated at all 16 combinations of x%4 and y%4.
 
-usage: python -I phase_grid.py OUT_PREFIX (--mac APPLEDOUBLE --res FONT:396 | --font FONT.F|FONT.ttf|FONT.bdf) [--letterspacing N]
+usage: python -I phase_grid.py OUT_PREFIX (--mac APPLEDOUBLE --res FONT:396 | --font FONT.F|FONT.ttf|FONT.bdf|FONT.dfont) [--letterspacing N]
 Writes OUT_PREFIX.png (1x, pure black and white) and OUT_PREFIX.json (every glyph's box and its block's phase).
 
 The image is a 4x4 grid of blocks. The block in column i, row j has its lines' origins at x = 4*k + i and y = 4*m + j
@@ -58,7 +58,11 @@ if a.mac:
     code = lambda ch: ch.encode("mac_roman")[0]
 else:
     ext = a.font.lower().rsplit(".", 1)[-1]
-    font = PixelTTF(a.font) if ext == "ttf" else BDFFont(a.font) if ext == "bdf" else BitmapFont(a.font)
+    if ext == "dfont":                           # bitmap-only sfnt in a .dfont (OS X conversions of Mac bitmap fonts)
+        from sbitfont import SbitFont
+        font = SbitFont(a.font, mac_bytes=True)          # keyed by original Mac byte codes, like the QuickDraw fonts
+    else:
+        font = PixelTTF(a.font) if ext == "ttf" else BDFFont(a.font) if ext == "bdf" else BitmapFont(a.font)
     code = ord if ext in ("ttf", "bdf") else (lambda ch: ch.encode("mac_roman")[0])
 
 LOW_NAMES = {}                                    # codes below 32 have no Mac Roman meaning; label them <11> etc.
