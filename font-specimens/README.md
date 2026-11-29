@@ -329,6 +329,10 @@ strike (`bloc`/`bdat`), which `tools/sbitfont.py` reads exactly, metrics include
 
 `phase_grid.py --font` accepts these `.dfont` files.
 
+`phase-grid/pruna-picks-mac/Boston_20_sq_ls2_mac_6x_*` is the `pick_typical.py` vote on a Pruna 6× upscale of the
+Boston 20 grid. Its report lists characters by their Mac Roman labels, so where Boston has its own symbols the label
+is not the glyph shown.
+
 ### Apple II MousePaint fonts
 
 `phase-grid/square-ls2-apple2/` has grids for six bitmap fonts from MousePaint (Apple II). Despite some of their names,
