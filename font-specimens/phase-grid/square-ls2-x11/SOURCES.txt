@@ -1,0 +1,2 @@
+# name | TrueType font (in ttf/) | glyphs beyond printable ASCII (--extra)
+X11_6x13_sq_ls2|6x13-ISO8859-1-Fixed.ttf|00-1F (the X11 line-drawing and symbol glyphs) and 7F-FF (Latin-1)
