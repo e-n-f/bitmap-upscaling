@@ -393,6 +393,8 @@ Glyphs that duplicate one already shown are left out. Three Latin-1 characters (
 and the blank 0A and A0 have no ink. Its caption is set in 6x13 itself, because the Geneva 9 bitmap used for the
 other captions came from an archive that is not in this repository.
 
+`phase-grid/pruna-picks-x11/X11_6x13_sq_ls2_6x_*` is the `pick_typical.py` vote on a Pruna 6× upscale of that grid.
+
 ### Second runs, and combining runs
 
 `pruna-picks-mac/` also has second Pruna 6× runs of six fonts. Some were made from Gaussian-processed input (`_gauss`:
