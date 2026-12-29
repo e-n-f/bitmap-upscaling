@@ -315,6 +315,12 @@ correction. In the earlier ASCII grids for Los Angeles 12 and San Francisco 18, 
 the labels of the last few characters on the last line by one. Boxes are now labelled by the glyph's own code, and
 all picks were re-run.
 
+### New York 18
+
+`phase-grid/square-ls2-mac/NewYork_18_sq_ls2_mac` is a full-character-set grid for New York 18 (LOSTFONTS FONT 274; the
+copy in System 6.0.8 is identical). It has 165 characters, a 21 px line height and a 17 px ascent. The System 0.85
+suitcase has a different, earlier New York 18 (`mac-classic/NewYork_18-v2.png`), not used here.
+
 ### Boston
 
 `phase-grid/square-ls2-mac/Boston_<size>_sq_ls2_mac` are full-character-set grids, like the others in that folder,

@@ -25,3 +25,4 @@ Boston_20|dfont/Boston_20.dfont (JohnDDuncanIII/macfonts, Macintosh OS 1-6/OS X;
 Boston_24|dfont/Boston_24.dfont (JohnDDuncanIII/macfonts, Macintosh OS 1-6/OS X; bitmap-only sfnt strike)|sfnt ppem 24
 Boston_26|dfont/Boston_26.dfont (JohnDDuncanIII/macfonts, Macintosh OS 1-6/OS X; bitmap-only sfnt strike)|sfnt ppem 26
 Boston_30|dfont/Boston_30.dfont (JohnDDuncanIII/macfonts, Macintosh OS 1-6/OS X; bitmap-only sfnt strike)|sfnt ppem 30
+NewYork_18|._LOSTFONTS|FONT:274
